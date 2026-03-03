@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Solutions - Tecnologia e Inovação</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Tech<span>Nova</span></a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Transformamos ideias em <span>soluções digitais</span></h1>
+        <p>Consultoria em tecnologia, desenvolvimento de software e infraestrutura para empresas que querem crescer no mundo digital.</p>
+        <a href="servicos.html" class="btn">Conheça Nossos Serviços</a>
+    </section>
+
+    <section>
+        <h2>Nossos Serviços</h2>
+        <p class="subtitle">Soluções completas para a transformação digital da sua empresa</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">💻</div>
+                <h3>Desenvolvimento Web</h3>
+                <p>Sites, sistemas web e aplicações sob medida com as tecnologias mais modernas do mercado.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">☁️</div>
+                <h3>Infraestrutura Cloud</h3>
+                <p>Migração, configuração e gerenciamento de servidores na nuvem com AWS, Azure e GCP.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🔒</div>
+                <h3>Segurança Digital</h3>
+                <p>Auditoria de segurança, implementação de firewalls e proteção contra ameaças cibernéticas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: #fff;">
+        <h2>Por que escolher a TechNova?</h2>
+        <p class="subtitle">Mais de 5 anos entregando resultados para nossos clientes</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">🚀</div>
+                <h3>Agilidade</h3>
+                <p>Metodologias ágeis para entregas rápidas e com qualidade.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🤝</div>
+                <h3>Parceria</h3>
+                <p>Trabalhamos lado a lado com nossos clientes em cada etapa do projeto.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">📈</div>
+                <h3>Resultados</h3>
+                <p>Foco em soluções que geram valor real para o seu negócio.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
+        <p>Desenvolvido por Alison Medeiros - RA 6324005 | UniFAAT - ADS</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

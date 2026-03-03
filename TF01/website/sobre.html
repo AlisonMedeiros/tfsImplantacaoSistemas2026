@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - TechNova Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Tech<span>Nova</span></a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html" class="active">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 60px 20px;">
+        <h1>Sobre a <span>TechNova</span></h1>
+        <p>Conheça nossa história, missão e os valores que nos guiam</p>
+    </section>
+
+    <section>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Quem Somos</h3>
+                <p>A <strong>TechNova Solutions</strong> é uma empresa de consultoria e desenvolvimento de tecnologia fundada em 2021, em Atibaia - SP. Nascemos com o propósito de ajudar pequenas e médias empresas a se modernizarem através de soluções digitais acessíveis e eficientes.</p>
+                <p>Nossa equipe é formada por profissionais apaixonados por tecnologia, com experiência em desenvolvimento web, infraestrutura em nuvem e segurança da informação. Acreditamos que a tecnologia deve ser uma aliada do crescimento, e não um obstáculo.</p>
+                <p>Hoje, atendemos mais de 50 clientes em todo o Brasil, sempre com foco em qualidade, transparência e resultados mensuráveis.</p>
+            </div>
+            <div class="mission-vision">
+                <div class="mv-card">
+                    <h4>🎯 Missão</h4>
+                    <p>Democratizar o acesso à tecnologia de qualidade, oferecendo soluções digitais inovadoras que impulsionem o crescimento de pequenas e médias empresas brasileiras.</p>
+                </div>
+                <div class="mv-card">
+                    <h4>🔭 Visão</h4>
+                    <p>Ser referência nacional em consultoria de tecnologia até 2030, reconhecida pela excelência no atendimento e pelo impacto positivo na transformação digital de nossos clientes.</p>
+                </div>
+                <div class="mv-card">
+                    <h4>💡 Valores</h4>
+                    <p>Inovação contínua, transparência nas relações, compromisso com resultados, respeito às pessoas e responsabilidade social.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: #fff;">
+        <h2>Nossa Equipe</h2>
+        <p class="subtitle">Profissionais dedicados a entregar o melhor para você</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">👨‍💻</div>
+                <h3>Desenvolvimento</h3>
+                <p>Desenvolvedores full-stack com experiência em React, Node.js, Python e PHP.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🛠️</div>
+                <h3>Infraestrutura</h3>
+                <p>Engenheiros DevOps especializados em AWS, Docker e Kubernetes.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🎨</div>
+                <h3>Design</h3>
+                <p>Designers UX/UI focados em criar experiências intuitivas e acessíveis.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
+        <p>Desenvolvido por Alison Medeiros - RA 6324005 | UniFAAT - ADS</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

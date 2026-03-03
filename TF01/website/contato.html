@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - TechNova Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Tech<span>Nova</span></a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 60px 20px;">
+        <h1>Entre em <span>Contato</span></h1>
+        <p>Estamos prontos para ajudar sua empresa a crescer</p>
+    </section>
+
+    <section>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2 style="text-align: left; margin-bottom: 30px;">Informações de Contato</h2>
+                <div class="contact-item">
+                    <div class="icon">📍</div>
+                    <div>
+                        <h4>Endereço</h4>
+                        <p>Rua da Inovação, 1024<br>Centro, Atibaia - SP<br>CEP: 12940-000</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="icon">📞</div>
+                    <div>
+                        <h4>Telefone</h4>
+                        <p>(11) 4000-1234<br>(11) 99876-5432</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="icon">📧</div>
+                    <div>
+                        <h4>E-mail</h4>
+                        <p>contato@technova.com.br<br>suporte@technova.com.br</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="icon">🕐</div>
+                    <div>
+                        <h4>Horário de Atendimento</h4>
+                        <p>Segunda a Sexta: 08h às 18h<br>Sábado: 09h às 13h</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2 style="text-align: left; margin-bottom: 30px;">Envie uma Mensagem</h2>
+                <form action="#" method="POST" onsubmit="return enviarFormulario(event)">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto *</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="orcamento">Solicitar Orçamento</option>
+                            <option value="suporte">Suporte Técnico</option>
+                            <option value="parceria">Proposta de Parceria</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Descreva como podemos ajudá-lo..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
+        <p>Desenvolvido por Alison Medeiros - RA 6324005 | UniFAAT - ADS</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+
+        function enviarFormulario(event) {
+            event.preventDefault();
+            alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+            event.target.reset();
+            return false;
+        }
+    </script>
+</body>
+</html>
